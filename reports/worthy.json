@@ -1,0 +1,694 @@
+{
+  "site": "https://megacon.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/blog/",
+      "score": 85
+    },
+    {
+      "url": "/blog/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/blog/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/client/",
+      "score": 85
+    },
+    {
+      "url": "/courses/",
+      "score": 80
+    },
+    {
+      "url": "/events/",
+      "score": 80
+    },
+    {
+      "url": "/jual-box-culvert-batu",
+      "score": 85
+    },
+    {
+      "url": "/jual-box-culvert-bima",
+      "score": 85
+    },
+    {
+      "url": "/jual-box-culvert-padang",
+      "score": 85
+    },
+    {
+      "url": "/jual-cover-u-ditch-salatiga",
+      "score": 85
+    },
+    {
+      "url": "/jual-kanstin-batu",
+      "score": 85
+    },
+    {
+      "url": "/jual-kanstin-bima",
+      "score": 85
+    },
+    {
+      "url": "/jual-kanstin-binjai",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-beton-bertulang-banyumas",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-beton-bertulang-banyuwangi",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-beton-bertulang-lombok",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-beton-bertulang-situbondo",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-beton-bertulang-sumedang",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-drainase-banjarbaru",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-drainase-cirebon",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-drainase-gorontalo",
+      "score": 85
+    },
+    {
+      "url": "/jual-pipa-drainase-padang",
+      "score": 85
+    },
+    {
+      "url": "/jual-tiang-pancang-magetan",
+      "score": 85
+    },
+    {
+      "url": "/jual-tiang-pancang-prabumulih",
+      "score": 85
+    },
+    {
+      "url": "/jual-tiang-pancang-surabaya",
+      "score": 85
+    },
+    {
+      "url": "/jual-u-ditch-banyumas",
+      "score": 85
+    },
+    {
+      "url": "/jual-u-ditch-cirebon",
+      "score": 85
+    },
+    {
+      "url": "/jual-u-ditch-gorontalo",
+      "score": 85
+    },
+    {
+      "url": "/jual-u-ditch-lumajang",
+      "score": 85
+    },
+    {
+      "url": "/jual-u-ditch-padang-sidempuan",
+      "score": 85
+    },
+    {
+      "url": "/jual-u-ditch-padang",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-1000-mm-x-1000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-1200-mm-x-1200-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-1400-mm-x-1400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-1500-mm-x-1500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-1600-mm-x-1600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-1800-mm-x-1800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-2000-mm-x-2000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-2500-mm-x-2500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-3000-mm-x-3000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-400-mm-x-400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-4000-mm-x-4000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-500-mm-x-500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-600-mm-x-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/box-culvert-800-mm-x-800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-1000/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-1200/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-1400/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-1500/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-2000/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-300/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-400/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-500/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-600/",
+      "score": 85
+    },
+    {
+      "url": "/jual/cover-u-ditch-800/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-1-uk-1000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-1-uk-1200-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-1-uk-1500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-1-uk-300-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-1-uk-400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-1-uk-500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-1-uk-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-1-uk-800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-2-uk-1000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-2-uk-1200-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-2-uk-1500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-2-uk-300-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-2-uk-400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-2-uk-500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-2-uk-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-2-uk-800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-3-uk-1000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-3-uk-1200-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-3-uk-1500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-3-uk-300-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-3-uk-400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-3-uk-500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-3-uk-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-bertulang-r-kelas-3-uk-800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-tidak-bertulang-nr-v-uk-1000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-tidak-bertulang-nr-v-uk-300-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-tidak-bertulang-nr-v-uk-400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-tidak-bertulang-nr-v-uk-500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-tidak-bertulang-nr-v-uk-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/pipa-beton-tidak-bertulang-nr-v-uk-800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/road-barrier-1000/",
+      "score": 85
+    },
+    {
+      "url": "/jual/road-barrier-1500/",
+      "score": 85
+    },
+    {
+      "url": "/jual/road-barrier-600/",
+      "score": 85
+    },
+    {
+      "url": "/jual/road-barrier-800/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1000-mm-x-1000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1000-mm-x-1200-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1200-mm-x-1200-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1200-mm-x-1400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1400-mm-x-1400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1400-mm-x-1600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1500-mm-x-1500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1600-mm-x-1600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-1600-mm-x-1800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-2000-mm-x-2000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-300-mm-x-300-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-300-mm-x-400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-300-mm-x-500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-400-mm-x-400-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-400-mm-x-500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-400-mm-x-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-500-mm-x-500-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-500-mm-x-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-500-mm-x-700-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-600-mm-x-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-600-mm-x-700-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-600-mm-x-800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-800-mm-x-1000-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-800-mm-x-1200-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-800-mm-x-600-mm/",
+      "score": 85
+    },
+    {
+      "url": "/jual/u-ditch-800-mm-x-800-mm/",
+      "score": 85
+    },
+    {
+      "url": "/kontak/",
+      "score": 85
+    },
+    {
+      "url": "/portfolio/",
+      "score": 80
+    },
+    {
+      "url": "/privacy-policy/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/box-culvert/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/cover-u-ditch/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/pipa-beton/bertulang/tipe-r-kelas-1/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/pipa-beton/bertulang/tipe-r-kelas-2/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/pipa-beton/bertulang/tipe-r-kelas-3/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/pipa-beton/tidak-bertulang/tipe-nr-v/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/road-barrier/",
+      "score": 85
+    },
+    {
+      "url": "/product-category/u-ditch/",
+      "score": 85
+    },
+    {
+      "url": "/produk/box-culvert/",
+      "score": 87
+    },
+    {
+      "url": "/produk/box-culvert/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/11/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/12/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/13/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/14/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/15/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/produk/box-culvert/page/3/",
+      "score": 87
+    },
+    {
+      "url": "/produk/box-culvert/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/produk/box-culvert/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/produk/cover-u-ditch/",
+      "score": 85
+    },
+    {
+      "url": "/produk/cover-u-ditch/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/cover-u-ditch/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/produk/",
+      "score": 85
+    },
+    {
+      "url": "/produk/kanstin/",
+      "score": 85
+    },
+    {
+      "url": "/produk/kanstin/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/kanstin/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pagar-beton/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pagar-beton/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pagar-beton/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pipa-beton-bertulang/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pipa-beton-bertulang/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pipa-beton-bertulang/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pipa-drainase/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pipa-drainase/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/pipa-drainase/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/produk/road-barrier/",
+      "score": 85
+    },
+    {
+      "url": "/produk/road-barrier/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/road-barrier/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/produk/sheet-pile/",
+      "score": 85
+    },
+    {
+      "url": "/produk/sheet-pile/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/sheet-pile/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/produk/tiang-pancang/",
+      "score": 85
+    },
+    {
+      "url": "/produk/tiang-pancang/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/tiang-pancang/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/produk/u-ditch/",
+      "score": 85
+    },
+    {
+      "url": "/produk/u-ditch/page/2/",
+      "score": 85
+    },
+    {
+      "url": "/produk/u-ditch/page/3/",
+      "score": 85
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 85
+    },
+    {
+      "url": "/terms-of-service/",
+      "score": 85
+    },
+    {
+      "url": "/testimonials/",
+      "score": 85
+    }
+  ]
+}
